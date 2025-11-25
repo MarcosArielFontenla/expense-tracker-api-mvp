@@ -1,0 +1,38 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/0. API/">
+    <Project Path="ExpenseTracker.API/ExpenseTracker.API.csproj" />
+  </Folder>
+  <Folder Name="/src/1. Modules/" />
+  <Folder Name="/src/1. Modules/Budgets/">
+    <Project Path="ExpenseTracker.Modules.Budgets.Application/ExpenseTracker.Modules.Budgets.Application.csproj" />
+    <Project Path="ExpenseTracker.Modules.Budgets.Domain/ExpenseTracker.Modules.Budgets.Domain.csproj" />
+    <Project Path="ExpenseTracker.Modules.Budgets.Infrastructure/ExpenseTracker.Modules.Budgets.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/1. Modules/Categories/">
+    <Project Path="ExpenseTracker.Modules.Categories.Application/ExpenseTracker.Modules.Categories.Application.csproj" />
+    <Project Path="ExpenseTracker.Modules.Categories.Domain/ExpenseTracker.Modules.Categories.Domain.csproj" />
+    <Project Path="ExpenseTracker.Modules.Categories.Infrastructure/ExpenseTracker.Modules.Categories.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/1. Modules/Identity/">
+    <Project Path="ExpenseTracker.Modules.Identity.Application/ExpenseTracker.Modules.Identity.Application.csproj" />
+    <Project Path="ExpenseTracker.Modules.Identity.Domain/ExpenseTracker.Modules.Identity.Domain.csproj" />
+    <Project Path="ExpenseTracker.Modules.Identity.Infrastructure/ExpenseTracker.Modules.Identity.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/1. Modules/Reporting/">
+    <Project Path="ExpenseTracker.Modules.Reporting.Application/ExpenseTracker.Modules.Reporting.Application.csproj" />
+    <Project Path="ExpenseTracker.Modules.Reporting.Domain/ExpenseTracker.Modules.Reporting.Domain.csproj" />
+    <Project Path="ExpenseTracker.Modules.Reporting.Infrastructure/ExpenseTracker.Modules.Reporting.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/1. Modules/Transactions/">
+    <Project Path="ExpenseTracker.Modules.Transactions.Application/ExpenseTracker.Modules.Transactions.Application.csproj" />
+    <Project Path="ExpenseTracker.Modules.Transactions.Domain/ExpenseTracker.Modules.Transactions.Domain.csproj" />
+    <Project Path="ExpenseTracker.Modules.Transactions.Infrastructure/ExpenseTracker.Modules.Transactions.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/2. Shared/">
+    <Project Path="ExpenseTracker.Shared.Abstractions/ExpenseTracker.Shared.Abstractions.csproj" />
+    <Project Path="ExpenseTracker.Shared.Contracts/ExpenseTracker.Shared.Contracts.csproj" />
+    <Project Path="ExpenseTracker.Shared.Infrastructure/ExpenseTracker.Shared.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
